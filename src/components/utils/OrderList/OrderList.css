@@ -50,6 +50,8 @@
     gap: 12px;
     padding: 4px 0;
 }
+.orderList .libros li span:last-child,
+.orderList .total span:last-child { white-space: nowrap; }
 
 .orderList .total {
     display: flex;

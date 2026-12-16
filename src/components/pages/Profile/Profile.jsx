@@ -1,5 +1,4 @@
 import { useContext } from "react";
-import { useNavigate } from "react-router-dom";
 import { AuthContext } from "../../../context/auth/AuthContext.jsx";
 import { ultimosPedidos } from "../../../utils/orders.js";
 import { Button } from "../../utils/Button/Button.jsx";
@@ -9,15 +8,12 @@ import "./Profile.css";
 // Vista protegida (ver ProtectedRoute en App.jsx): datos del usuario y sus últimos cinco pedidos.
 export default function Profile() {
     const { user, logout } = useContext(AuthContext);
-    const navigate = useNavigate();
 
     const pedidos = ultimosPedidos(user.id, 5);
     const iniciales = `${user.nombre[0]}${user.apellidos[0]}`;
 
-    const cerrarSesion = () => {
-        logout();
-        navigate("/index");
-    };
+    // Al cerrar sesión no hace falta navegar: ProtectedRoute ve user = null y lleva al login.
+    const cerrarSesion = () => logout();
 
     return (
         <div className="container perfil">
