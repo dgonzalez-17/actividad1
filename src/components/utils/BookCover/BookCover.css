@@ -3,13 +3,18 @@
     width: 100%;
     max-width: 260px;
     border-radius: 12px;
-    padding: 20px 16px;
+    padding: 10px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     color: #ffffff;
     background-color: #12223A;
     box-shadow: 0 6px 18px rgba(18, 34, 58, 0.25);
+}
+.bookCover img {
+    border-radius: 10px;
+    margin: 0 !important;
+    padding: 0;
 }
 .bookCoverTitulo {
     font-family: "Caprasimo", serif;

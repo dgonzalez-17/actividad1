@@ -1,7 +1,18 @@
 import { Link } from "react-router-dom";
 import "./GenderBar.css";
 
-const GENEROS = ["Novela", "Ensayo", "Poesía", "Cómic", "Infantil"];
+const GENEROS = ["Autoayuda",
+    "Biografía",
+    "Ciencia ficción",
+    "Ensayo",
+    "Fantasía",
+    "Histórica",
+    "Infantil",
+    "Misterio",
+    "Novela",
+    "Poesía",
+    "Romance",
+    "Terror"];
 
 export default function GenderBar({origen}) {
     return (

@@ -4,7 +4,7 @@ import CardBook from "../../utils/CardBook/CardBook.jsx";
 import { useBooks } from "../../../hooks/useBook.js";
 import { generos } from "../../../utils/books.js";
 
-const POR_PAGINA = 8;
+const POR_PAGINA = 12;
 const precioDesde = (l) => Math.min(...[l.precioFisico, l.precioDigital].filter((p) => p !== null));
 const ORDENES = {
     relevancia: { etiqueta: "Relevancia", fn: null },
@@ -25,6 +25,11 @@ export default function Catalog() {
     const paginas = Math.max(1, Math.ceil(ordenados.length / POR_PAGINA));
     const pagina = Math.min(Math.max(parseInt(params.get("pag"), 10) || 1, 1), paginas);
     const visibles = ordenados.slice((pagina - 1) * POR_PAGINA, pagina * POR_PAGINA);
+
+    const paginasPorBloque = 10;
+    const inicioBloque = Math.floor((pagina - 1) / paginasPorBloque) * paginasPorBloque + 1;
+    const finBloque = Math.min(inicioBloque + paginasPorBloque - 1, paginas);
+    const paginasVisibles = Array.from( { length: finBloque - inicioBloque + 1 }, (_, i) => inicioBloque + i );
 
     // Construye una URL del catálogo cambiando solo los parámetros indicados.
     const enlace = (cambios) => {
@@ -65,12 +70,14 @@ export default function Catalog() {
                     </select>
                 </div>
                 <div className="col-md-3 mb-3">
-                    <h5>Género</h5>
-                    <div className="d-flex flex-column">
-                        <Link to={enlace({ genero: "", pag: "" })} className={genero === "" ? "fw-bold" : ""}>Todos</Link>
-                        {generos.map((g) => (
-                            <Link key={g} to={enlace({ genero: g, pag: "" })} className={genero === g ? "fw-bold" : ""}>{g}</Link>
-                        ))}
+                    <div className="listaGenero">
+                        <h5>Género</h5>
+                        <div className="d-flex flex-column">
+                            <Link to={enlace({ genero: "", pag: "" })} className={genero === "" ? "fw-bold" : ""}>Todos</Link>
+                            {generos.map((g) => (
+                                <Link key={g} to={enlace({ genero: g, pag: "" })} className={genero === g ? "fw-bold" : ""}>{g}</Link>
+                            ))}
+                        </div>
                     </div>
                 </div>
                 <div className="col-md-9">
@@ -90,11 +97,13 @@ export default function Catalog() {
                             </div>
                             {paginas > 1 && (
                                 <div className="row paginacion">
-                                    {Array.from({ length: paginas }, (_, i) => i + 1).map((n) => (
+                                    {pagina > 1 && ( <Link to={enlace({ pag: pagina - 1 === 1 ? "" : String(pagina - 1) })} className="btn btn-secondary" > Anterior </Link> )}
+                                    {paginasVisibles.map((n) => (
                                         <Link key={n} to={enlace({ pag: n === 1 ? "" : String(n) })} className={`btn ${n === pagina ? "btn-primary" : "btn-secondary"}`}>
                                             {n}
                                         </Link>
                                     ))}
+                                    {pagina < paginas && ( <Link to={enlace({ pag: String(pagina + 1) })} className="btn btn-secondary" > Siguiente </Link> )}
                                 </div>
                             )}
                         </div>

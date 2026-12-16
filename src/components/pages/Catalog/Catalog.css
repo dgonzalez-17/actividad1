@@ -1,6 +1,41 @@
 .buscador {
     padding-bottom: 50px;
 }
+
+
+.resultados {
+    color: #12223A;
+    font-family: "Caprasimo", serif;
+    font-weight: 400;
+    font-size: 2em;
+    padding-bottom: 15px;
+}
+.orden {
+    padding-bottom: 30px;
+}
+
+select {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.listaGenero {
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #edeae1;
+    padding: 20px;
+}
+.listaGenero h5 {
+    color: #12223A;
+}
+.listaGenero a {
+    color: #5B5B66;
+    text-decoration: none;
+}
+.listaGenero .fw-bold {
+    font-weight: bolder;
+}
+
 .paginacion {
     display: flex;
     justify-content: center; /* Centra los enlaces horizontalmente */
