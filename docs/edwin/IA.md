@@ -44,6 +44,22 @@ Rama: `edwin/login-perfil`. El registro común del grupo está en `docs/IA_LOG.m
 
 ---
 
+## Capturas del trabajo en el repositorio anterior
+
+Están en `docs/edwin/repo-anterior/`. Son del trabajo hecho el 15 dic en `relatos-de-papel` (TypeScript con Tailwind). Ese código no está en este repo, pero muestra los prompts y el proceso que luego se adaptó aquí.
+
+| Captura | Qué muestra |
+| --- | --- |
+| `01-usuarios.webp` | Prompt y respuesta: usuarios de prueba |
+| `02-pedidos-1.webp`, `02-pedidos-2.webp` | Prompt y respuesta: pedidos de prueba generados con bucles |
+| `03-authcontext-1.webp`, `03-authcontext-2.webp` | Código del contexto de autenticación (useState, useEffect, useContext) |
+| `03-main.webp` | `AuthProvider` envolviendo la app en `main.tsx` |
+| `05-login-prompt.webp` | Prompt de estilos del login y respuesta |
+| `05-login-codigo-1.webp` … `05-login-codigo-3.webp` | Código del login con estilos (la lógica la escribí yo) |
+| `05-login-escritorio.webp`, `05-login-error.webp`, `05-login-movil.webp` | Resultado en el navegador: escritorio, error y móvil |
+
+---
+
 ## Resumen
 
 - Respuestas correctas o parcialmente correctas: 3 de 3 (100 %; una parcial, corregida)
