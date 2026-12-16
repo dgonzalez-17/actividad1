@@ -1,0 +1,11 @@
+.bookDetail { padding-top: 24px; padding-bottom: 40px; }
+.bookDetail .autor { color: #5B5B66; }
+.bookDetail .precio { font-size: 1.6em; font-weight: 600; color: #12223A; }
+.bookDetail .formato {
+    border: 1px solid #E6DCCB;
+    border-radius: 12px;
+    background: #ffffff;
+    padding: 10px 14px;
+    margin-bottom: 8px;
+}
+.bookDetail .formato.agotado { opacity: 0.55; }
