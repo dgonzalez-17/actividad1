@@ -1,0 +1,9 @@
+.checkout { padding-top: 24px; padding-bottom: 40px; }
+.checkout .resumen {
+    background: #ffffff;
+    border: 1px solid #E6DCCB;
+    border-radius: 12px;
+    padding: 20px;
+}
+.checkout .linea { display: flex; justify-content: space-between; padding: 6px 0; }
+.checkout .total { border-top: 1px solid #E6DCCB; margin-top: 8px; padding-top: 10px; font-weight: 700; font-size: 1.1em; }

@@ -1,0 +1,10 @@
+.header .buscadorHeader form { display: flex; gap: 8px; }
+.header .buscadorHeader input { max-width: 520px; }
+.header .menu a { color: #12223A; text-decoration: none; }
+.header .menu a:hover { color: #9A5B2B; }
+.carritoMenu { min-width: 340px; padding: 12px 14px; }
+.carritoMenu .linea { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid #edeae1; }
+.carritoMenu .linea small { color: #5B5B66; display: block; }
+.carritoMenu .cantidad { display: flex; align-items: center; gap: 6px; }
+.carritoMenu .cantidad button { width: 24px; height: 24px; padding: 0; line-height: 1; }
+.carritoMenu .total { display: flex; justify-content: space-between; font-weight: 700; padding: 10px 0; }

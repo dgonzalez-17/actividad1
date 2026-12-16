@@ -1,44 +1,40 @@
-import { CartContext } from "./CartContext";
+import { useState } from "react";
+import { CartContext } from "./CartContext.jsx";
 
-export function CartProvider({children}) {
+// Cada item: { id, libroId, titulo, autor, tipo, formato, precio, cantidad }
+// `id` identifica la línea del carrito (libro + formato); `cantidad` y `total` se derivan de items.
+export function CartProvider({ children }) {
     const [items, setItems] = useState([]);
-    const [cantidad, setCantidad] = useState(0);
-    const [total, setTotal] = useState(0);
 
-    const actualizarCarrito = ((item) => {
-        setItems(item);
-        setCantidad(nuevosItems.reduce((acc, i) => acc + i.cantidad, 0));
-        setTotal(nuevosItems.reduce((acc, i) => acc + i.precio * i.cantidad, 0));
-    });
-    const agregarItem = ((libro) => {
-        const existe = items.find((i) => i.id == libro.id);
+    const cantidad = items.reduce((acc, i) => acc + i.cantidad, 0);
+    const total = items.reduce((acc, i) => acc + i.precio * i.cantidad, 0);
 
-        if (existe) {
-            actualizarCarrito(
-                items.map((i) =>
-                    i.id === libro.id ? { ...i, cantidad: i.cantidad + 1 } : i
-                )
-            );
-        } else {
-            actualizarCarrito([...items, { ...libro, cantidad: 1}]);
-        }
-    });
-    const modificarItem = ((id, nvaCantidad) => {
-        if (cantidad <= 0) {
-            eliminarItem(id);
-            return;
-        }
-
-        actualizarCarrito(
-            items.map((i) => (i.id === id ? { ...i, cantidad: nvaCantidad} : i))
+    const agregarItem = (libro) => {
+        setItems((actuales) =>
+            actuales.some((i) => i.id === libro.id)
+                ? actuales.map((i) => (i.id === libro.id ? { ...i, cantidad: i.cantidad + 1 } : i))
+                : [...actuales, { ...libro, cantidad: 1 }]
         );
-    });
-    const eliminarItem = ((id) => {
-        actualizarCarrito(items.filter((i) => i.id !== id));
-    });
+    };
+
+    const modificarItem = (id, nuevaCantidad) => {
+        setItems((actuales) =>
+            nuevaCantidad <= 0
+                ? actuales.filter((i) => i.id !== id)
+                : actuales.map((i) => (i.id === id ? { ...i, cantidad: nuevaCantidad } : i))
+        );
+    };
+
+    const eliminarItem = (id) => {
+        setItems((actuales) => actuales.filter((i) => i.id !== id));
+    };
+
+    const vaciarCarrito = () => setItems([]);
 
     return (
-        <CartContext.Provider value={{items, cantidad, total, agregarItem, modificarItem, eliminarItem}}>
+        <CartContext.Provider
+            value={{ items, cantidad, total, agregarItem, modificarItem, eliminarItem, vaciarCarrito }}
+        >
             {children}
         </CartContext.Provider>
     );

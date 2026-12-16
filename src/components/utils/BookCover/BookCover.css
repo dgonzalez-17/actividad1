@@ -1,0 +1,25 @@
+.bookCover {
+    aspect-ratio: 2 / 3;
+    width: 100%;
+    max-width: 260px;
+    border-radius: 12px;
+    padding: 20px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #ffffff;
+    background-color: #12223A;
+    box-shadow: 0 6px 18px rgba(18, 34, 58, 0.25);
+}
+.bookCoverTitulo {
+    font-family: "Caprasimo", serif;
+    font-size: 1.4em;
+    line-height: 1.15;
+}
+.bookCoverAutor { font-size: 0.9em; opacity: 0.85; }
+.bookCover.genero-novela { background-color: #12223A; }
+.bookCover.genero-cuento { background-color: #2E5E7E; }
+.bookCover.genero-ensayo { background-color: #9A5B2B; }
+.bookCover.genero-poesia { background-color: #6B2E5F; }
+.bookCover.genero-infantil { background-color: #2E7D4F; }
+.bookCover.genero-comic { background-color: #B3261E; }
