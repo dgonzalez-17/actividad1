@@ -110,11 +110,29 @@ CÓMO LO QUIERO
 **Tiempo estimado ahorrado:** ~30 min
 **Captura:** prompt y respuesta en docs/edwin/05-login-prompt.webp; código en docs/edwin/05-login-codigo-1.webp, 05-login-codigo-2.webp y 05-login-codigo-3.webp; resultado en docs/edwin/05-login-escritorio.webp, 05-login-error.webp y 05-login-movil.webp; versión final del proyecto en docs/edwin/05-login-jsx.webp
 
+
+
+## #6 — Perfil con últimos pedidos, OrderList y cerrar sesión (Edwin, 16 dic)
+
+**Herramienta:** Claude Code
+**Prompt:** siguiente paso del plan: página de perfil protegida con los datos del usuario, sus 5 últimos pedidos en un componente `OrderList` y un botón «Cerrar sesión», con estilos en la paleta común del proyecto.
+**Nota:** incluye lógica (perfil, lista y cierre de sesión) y estilos (`Profile.css` y `OrderList.css`).
+**Resultado:** parcial, corregido
+**Qué hace:** `src/components/pages/Profile/Profile.jsx` muestra avatar con iniciales, nombre, email, teléfono y dirección, y obtiene los 5 últimos pedidos con `ultimosPedidos()`. `src/components/utils/OrderList/OrderList.jsx` solo pinta la lista que recibe: código, fecha, estado, libros y total con el envío. La ruta `/perfil` se añadió en `App.jsx`, protegida con `ProtectedRoute`.
+**Qué falló y cómo se corrigió:**
+- Al cerrar sesión debía ir a la página principal, pero acababa en el login: `ProtectedRoute` reacciona al `logout()` antes de que se procese la navegación (React Router 7). Cambiar el orden no lo arregló. Se dejó que `ProtectedRoute` lleve al login, que es lo habitual.
+- En móvil los precios se partían en dos líneas («S/» y el número). Se añadió `white-space: nowrap`. La captura de móvil es de antes de ese arreglo.
+
+**Qué comprobé:** `/perfil` sin sesión lleva al login; `lector@correo.com` ve 5 de sus 6 pedidos; la sesión sigue tras recargar; desde `/checkout` sin sesión, tras entrar con `andres@correo.com`, vuelve a `/checkout`; «Cerrar sesión» lleva al login y el Header vuelve a «Mi cuenta»; en móvil (375 px) se ve bien. `vite build` compila sin errores.
+**Líneas generadas:** ~205
+**Tiempo estimado ahorrado:** ~1 h
+**Captura:** docs/edwin/06-perfil-escritorio.webp y docs/edwin/06-perfil-movil.webp
+
 ---
 
 ## Resumen
 
-- Respuestas correctas o parcialmente correctas: 5 de 5 (100 %; una parcial, corregida)
+- Respuestas correctas o parcialmente correctas: 6 de 6 (100 %; dos parciales, corregidas)
 - Respuestas incorrectas: 0
-- Líneas aproximadas generadas con IA: ~210
-- Tiempo estimado ahorrado: ~2 h
+- Líneas aproximadas generadas con IA: ~415
+- Tiempo estimado ahorrado: ~3 h
