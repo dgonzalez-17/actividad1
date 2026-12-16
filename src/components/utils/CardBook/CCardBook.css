@@ -1,0 +1,22 @@
+.cardBook {
+    width: 100%;
+    border: 1px solid #edeae1;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+.cardBook img {
+    width: 100%;
+    background: #12223A;
+}
+.cardBook .texto {
+    background-color: #ffffff;
+    padding: 15px 20px;
+}
+.cardBook .texto .titulo {
+    color: #12223A;
+    font-weight: bold;
+}
+.cardBook .texto .opc span {
+    font-weight: bold;
+    color: #12223A;
+}

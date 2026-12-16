@@ -1,0 +1,26 @@
+.slider {
+    border-top: #e7e1da 1px solid;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.slider .box {
+    background-color: #12223A;
+    border-radius: 20px;
+}
+.slider .box .texto {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    color: #ffffff;
+    width: 50%;
+    margin-left:5%;
+}
+.slider .box .texto span {
+    display: block;
+    color: #cbb297;
+    padding: 0px !important;
+}
+.slider .box .texto h2 {
+    font-family: "Caprasimo", serif;
+    font-weight: 400;
+    font-style: normal;
+}

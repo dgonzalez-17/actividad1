@@ -1,0 +1,52 @@
+.banner {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.texto span {
+    color: #9A5B2B;
+    display: block;
+    font-size: 1em;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+.imagen img {
+    width: 100%;
+}
+
+.opciones {
+    display: block;
+    padding-bottom: 50px;
+}
+.opciones .box {
+    background-color: #ffffff;
+    border: 1px solid #edeae1;
+    border-radius: 10px;
+    padding: 10px 15px;
+}
+.opciones .box h3 {
+    font-family: "Caprasimo", serif;
+    font-size: 1em;
+    color: #12223A;
+}
+
+.genero {
+    padding-bottom: 50px;
+}
+.genero h3 {
+    font-family: "Caprasimo", serif;
+    color: #12223A;
+
+}
+
+.catalogo {
+    background-color: #12223A;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.catalogo h3 {
+    font-family: "Caprasimo", serif;
+    font-weight: normal;
+    padding-bottom: 15px;
+    color: #ffffff;
+}

@@ -1,0 +1,46 @@
+
+.genero-header {
+    border-top: #e7e1da 1px solid;
+    background-color: #FBF6EE;
+}
+.genero-header a {
+    color: #12223A;
+    display: inline-block;
+    padding: 4px 10px;
+    text-decoration: none;
+}
+.genero-header a:hover {
+    color: #9A5B2B;
+}
+.genero-landing {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 columnas del mismo tamaño exacto */
+    gap: 10px; /* Separación uniforme entre botones */
+    width: 100%;
+}
+.genero-landing a {
+    display: inline-block;
+    font-weight: bold;
+    text-align: left;
+    padding: 30px 5px 10px 10px;
+    text-decoration: none;
+    background-color: #007bff; /* Color de fondo opcional */
+    color: white;
+    border-radius: 5px;
+    white-space: nowrap; /* Evita que el texto salte de línea */
+}
+.genero-landing a:nth-child(5n + 1) {
+    background-color: #12223b;
+}
+.genero-landing a:nth-child(5n + 2) {
+    background-color: #995b2a;
+}
+.genero-landing a:nth-child(5n + 3) {
+    background-color: #3a4a3f;
+}
+.genero-landing a:nth-child(5n + 4) {
+    background-color: #6c2e3b;
+}
+.genero-landing a:nth-child(5n + 5) {
+    background-color: #2e4b6b;
+}

@@ -1,0 +1,13 @@
+.buscador {
+    padding-bottom: 50px;
+}
+.paginacion {
+    display: flex;
+    justify-content: center; /* Centra los enlaces horizontalmente */
+    align-items: center;     /* Alinea los enlaces verticalmente */
+    gap: 10px;               /* Espacio de 10px entre cada enlace */
+}
+.paginacion a {
+    display: inline-block !important;
+    width: auto;
+}
