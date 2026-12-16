@@ -1,0 +1,48 @@
+.perfil { padding-top: 24px; padding-bottom: 40px; }
+
+.perfil .tarjeta {
+    background: #ffffff;
+    border: 1px solid #E6DCCB;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.perfil .datos { text-align: center; }
+
+.perfil .avatar {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: #12223A;
+    color: #FBF6EE;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6em;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.perfil h2 {
+    font-size: 1.3em;
+    color: #12223A;
+    margin-bottom: 16px;
+}
+
+.perfil h3 {
+    font-size: 1.15em;
+    color: #12223A;
+    margin-bottom: 16px;
+}
+
+.perfil dl { text-align: left; margin-bottom: 20px; }
+.perfil dt {
+    font-size: 0.8em;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #9A5B2B;
+}
+.perfil dd { color: #12223A; margin-bottom: 10px; }
+
+.perfil .datos .btn { width: 100%; }
