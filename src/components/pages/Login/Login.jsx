@@ -1,6 +1,8 @@
 import { useContext, useState } from "react";
 import { Navigate, useLocation, useNavigate } from "react-router-dom";
 import { AuthContext } from "../../../context/auth/AuthContext.jsx";
+import { Button } from "../../utils/Button/Button.jsx";
+import "./Login.css";
 
 export default function Login() {
     const { user, login } = useContext(AuthContext);
@@ -26,15 +28,42 @@ export default function Login() {
     };
 
     return (
-        <form onSubmit={handleSubmit}>
-            <h1>Iniciar sesión</h1>
+        <div className="container login">
+            <form onSubmit={handleSubmit} className="loginCard">
+                <p className="marca">Relatos de papel</p>
+                <h1>Iniciar sesión</h1>
+                <p className="subtitulo">Accede para ver tu perfil y finalizar tus compras.</p>
 
-            <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} />
+                <div className="mb-3">
+                    <label htmlFor="login-email" className="form-label">Email</label>
+                    <input
+                        id="login-email"
+                        type="email"
+                        className="form-control"
+                        value={email}
+                        onChange={(e) => setEmail(e.target.value)}
+                        placeholder="tu@correo.com"
+                        autoComplete="email"
+                    />
+                </div>
 
-            <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} />
+                <div className="mb-3">
+                    <label htmlFor="login-password" className="form-label">Contraseña</label>
+                    <input
+                        id="login-password"
+                        type="password"
+                        className="form-control"
+                        value={password}
+                        onChange={(e) => setPassword(e.target.value)}
+                        placeholder="••••••••"
+                        autoComplete="current-password"
+                    />
+                </div>
 
-            <button type="submit">Entrar</button>
-            {error && <p style={{ color: "red" }}>{error}</p>}
-        </form>
+                {error && <div className="alert alert-danger py-2" role="alert">{error}</div>}
+
+                <Button type="submit" title="Entrar">Entrar</Button>
+            </form>
+        </div>
     );
 }
