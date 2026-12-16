@@ -1,11 +1,13 @@
-import React from "react";
+import { useBooks } from "../../../hooks/useBook.js";
 import "./Home.css";
 import GenderBar from "../../utils/GenderBar/GenderBar";
-import { Button } from "../../utils/Button/Button";
 import CardBook from "../../utils/CardBook/CardBook";
 import {Link} from "react-router-dom";
 
 export default function Home() {
+    const { books } = useBooks();
+    const recomendados = [...books].sort((a, b) => b.rating - a.rating).slice(0, 4);
+
     return (
         <>
         <GenderBar origen="header" />
@@ -28,18 +30,11 @@ export default function Home() {
         <div className="container">
             <h3>Recomendaciones para tí</h3>
             <div className="row">
-                <div className="col-md-3 col-xs-12">
-                    <CardBook />
-                </div>
-                <div className="col-md-3 col-xs-12">
-                    <CardBook />
-                </div>
-                <div className="col-md-3 col-xs-12">
-                    <CardBook />
-                </div>
-                <div className="col-md-3 col-xs-12">
-                    <CardBook />
-                </div>
+                {recomendados.map((libro) => (
+                    <div className="col-md-3 col-6" key={libro.id}>
+                        <CardBook libro={libro} />
+                    </div>
+                ))}
             </div>
         </div>
         </>

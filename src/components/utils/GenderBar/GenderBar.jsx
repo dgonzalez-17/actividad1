@@ -1,15 +1,15 @@
 import { Link } from "react-router-dom";
 import "./GenderBar.css";
 
+const GENEROS = ["Novela", "Ensayo", "Poesía", "Cómic", "Infantil"];
+
 export default function GenderBar({origen}) {
     return (
         <>
         <div className={`container-fluid genero-${origen} p-2`}>
-            <Link to="/">Novela</Link>
-            <Link to="/">Ensayo</Link>
-            <Link to="/">Poesía</Link>
-            <Link to="/">Cómic</Link>
-            <Link to="/">Infantil</Link>
+            {GENEROS.map((genero) => (
+                <Link key={genero} to={`/catalogo?${new URLSearchParams({ genero })}`}>{genero}</Link>
+            ))}
         </div>
         </>
     );
