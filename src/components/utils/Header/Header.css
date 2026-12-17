@@ -8,3 +8,20 @@
 .carritoMenu .cantidad { display: flex; align-items: center; gap: 6px; }
 .carritoMenu .cantidad button { width: 24px; height: 24px; padding: 0; line-height: 1; }
 .carritoMenu .total { display: flex; justify-content: space-between; font-weight: 700; padding: 10px 0; }
+
+/* El botón «Eliminar» lleva texto: no puede medir 24px como los de + y -. */
+.carritoMenu .cantidad button:last-child { width: auto; padding: 0 8px; }
+
+@media (max-width: 768px) {
+    .header { flex-wrap: wrap; }
+    .header .logo img { max-width: 130px; height: auto; }
+    .header .menu { margin-left: auto; }
+    /* El buscador baja a su propia línea. */
+    .header .buscadorHeader { order: 3; flex-basis: 100%; }
+    .header .buscadorHeader input { max-width: none; }
+}
+
+@media (max-width: 576px) {
+    .header .idioma { display: none; }
+    .carritoMenu { min-width: min(340px, calc(100vw - 24px)); }
+}

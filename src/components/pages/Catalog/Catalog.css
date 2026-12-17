@@ -46,3 +46,7 @@ select {
     display: inline-block !important;
     width: auto;
 }
+@media (max-width: 576px) {
+    .resultados { font-size: 1.4em; }
+    .orden select { max-width: 100%; }
+}

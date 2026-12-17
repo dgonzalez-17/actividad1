@@ -18,8 +18,17 @@ h1 {
 }
 
 footer {
+    background-color: #12223A;
+    color: #FBF6EE;
+    border-top: 4px solid #9A5B2B;
     padding-top: 30px;
     padding-bottom: 30px;
+}
+footer a { color: #FBF6EE; }
+footer a:hover { color: #E0B48A; }
+
+@media (max-width: 576px) {
+    footer { padding-top: 20px; padding-bottom: 20px; font-size: 0.9em; }
 }
 
 

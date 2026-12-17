@@ -20,3 +20,7 @@
     font-weight: bold;
     color: #12223A;
 }
+@media (max-width: 576px) {
+    .cardBook .texto { padding: 12px; }
+    .cardBook .texto .opc { flex-wrap: wrap; gap: 8px; }
+}

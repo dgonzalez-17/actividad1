@@ -44,3 +44,12 @@
 .genero-landing a:nth-child(5n + 5) {
     background-color: #2e4b6b;
 }
+@media (max-width: 992px) {
+    .genero-landing { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 576px) {
+    .genero-landing { grid-template-columns: repeat(2, 1fr); }
+    /* En móvil los géneros van en una sola línea deslizable. */
+    .genero-header { overflow-x: auto; white-space: nowrap; }
+}

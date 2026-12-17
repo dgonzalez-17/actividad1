@@ -1,7 +1,7 @@
 import { useNavigate } from "react-router-dom";
 import { Button } from "../Button/Button.jsx";
 import BookCover from "../BookCover/BookCover.jsx";
-import "./CCardBook.css";
+import "./CardBook.css";
 
 // Precio «desde» y formatos disponibles de un libro.
 function resumen(libro) {
