@@ -1,4 +1,3 @@
-import React from "react";
 import "./Landing.css";
 import { Button } from "../../utils/Button/Button";
 import GenderBar from "../../utils/GenderBar/GenderBar";
@@ -30,7 +29,7 @@ export default function Landing() {
                         </Link>
                     </div>
                     <div className="imagen col-md-4">
-                        <img src="banner.png" title="Relatos de papel" />
+                        <img src="/banner.png" alt="Relatos de papel" title="Relatos de papel" />
                     </div>
                 </div>
             </div>

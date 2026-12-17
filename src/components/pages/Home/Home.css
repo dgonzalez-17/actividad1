@@ -24,3 +24,10 @@
     font-weight: 400;
     font-style: normal;
 }
+@media (max-width: 768px) {
+    .slider .box .texto {
+        width: auto;
+        margin-left: 0;
+        padding: 30px 24px;
+    }
+}

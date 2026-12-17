@@ -50,3 +50,8 @@
     padding-bottom: 15px;
     color: #ffffff;
 }
+@media (max-width: 768px) {
+    .banner { padding-top: 24px; padding-bottom: 24px; }
+    .banner .imagen { margin-top: 24px; }
+    .opciones .box { margin-bottom: 12px; }
+}
