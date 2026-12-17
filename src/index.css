@@ -24,8 +24,18 @@ footer {
     padding-top: 30px;
     padding-bottom: 30px;
 }
-footer a { color: #FBF6EE; }
+footer a { display: block; color: #FBF6EE; text-decoration: none; padding: 2px 0; }
 footer a:hover { color: #E0B48A; }
+footer h6 { color: #E0B48A; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8em; }
+footer .footerMarca { font-family: "Caprasimo", serif; font-size: 1.4em; margin-bottom: 6px; }
+footer .footerCopy {
+    border-top: 1px solid rgba(251, 246, 238, 0.2);
+    margin: 10px 0 0;
+    padding-top: 15px;
+    font-size: 0.85em;
+    opacity: 0.8;
+    text-align: center;
+}
 
 @media (max-width: 576px) {
     footer { padding-top: 20px; padding-bottom: 20px; font-size: 0.9em; }
