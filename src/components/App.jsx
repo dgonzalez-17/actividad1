@@ -12,6 +12,7 @@ import Catalog from './pages/Catalog/Catalog.jsx';
 import BookDetail from "./pages/BookDetail/BookDetail.jsx";
 import Checkout from "./pages/Checkout/Checkout.jsx";
 import ProtectedRoute from "./utils/ProtectedRoute/ProtectedRoute.jsx";
+import Profile from "./pages/Profile/Profile.jsx";
 
 function App() {
   return (
@@ -29,6 +30,7 @@ function App() {
                     <Route path='catalogo' element={<Catalog/>} />
                     <Route path='catalogo/:bookId' element={<BookDetail/>} />
                     <Route path='checkout' element={<ProtectedRoute><Checkout/></ProtectedRoute>} />
+                    <Route path='perfil' element={<ProtectedRoute><Profile/></ProtectedRoute>} />
                   </Route>
             </Routes>
           </section>
