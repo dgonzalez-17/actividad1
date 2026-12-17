@@ -1,10 +1,23 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { CartContext } from "./CartContext.jsx";
 
-// Cada item: { id, libroId, titulo, autor, tipo, formato, precio, cantidad }
-// `id` identifica la línea del carrito (libro + formato); `cantidad` y `total` se derivan de items.
+const STORAGE_KEY = 'relatos-carrito'
+
+const carritoGuardado = () => {
+    try {
+        const guardado = JSON.parse(localStorage.getItem(STORAGE_KEY))
+        return Array.isArray(guardado) ? guardado : []
+    } catch {
+        return []
+    }
+}
+
 export function CartProvider({ children }) {
-    const [items, setItems] = useState([]);
+    const [items, setItems] = useState(carritoGuardado);
+
+    useEffect(() => {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(items))
+    }, [items]);
 
     const cantidad = items.reduce((acc, i) => acc + i.cantidad, 0);
     const total = items.reduce((acc, i) => acc + i.precio * i.cantidad, 0);
