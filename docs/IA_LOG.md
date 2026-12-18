@@ -1,15 +1,21 @@
-# Registro de uso de IA
+# Registro de uso de IA (resumen del grupo)
 
-Obligatorio para la vídeo-memoria (criterio 6). Anotad aquí **cada vez que uséis IA**: qué pedisteis, qué salió y si hizo falta corregirlo. Al final se calculan los cuatro datos que pide el enunciado.
+Obligatorio para la vídeo-memoria (criterio 6). El detalle de cada uso (prompts, resultado, correcciones, líneas y tiempo) está en un archivo por persona:
 
-| # | Quién | Herramienta / modelo | Tarea | Prompt (resumen) | Resultado | Correcto / Parcial / Incorrecto | Líneas aprox. | Tiempo ahorrado aprox. |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | | Claude Code | Datos de prueba: `books.js`, `users.js`, `orders.js` | _(pegar el prompt real)_ | 26 libros, 2 usuarios y 8 pedidos con totales calculados | | ~220 | |
-| 2 | | Claude Code | Detalle de libro, checkout, ProtectedRoute, hook `useBook` | _(pegar el prompt real)_ | | | ~350 | |
-| 3 | | Claude Code | Carrito desplegable en el Header, buscador por título, Catalog con filtros/orden/paginación, CardBook con datos reales | _(pegar el prompt real)_ | | | ~330 | |
-| 4 | | | Estilos CSS (línea visual: `#12223A`, `#9A5B2B`, fondo `#FBF6EE`) | | | | | |
+- [Yesid](yesid/IA.md): datos de prueba, detalle, checkout, carrito del Header, buscador y catálogo.
+- [Edwin](edwin/IA.md): login y perfil.
+- [Erick](erick/IA.md): carrito en localStorage, responsive y footer.
 
-## Resumen para el vídeo
+El enunciado pide usar IA para estilos CSS y datos de prueba. La lógica con IA está declarada igualmente en cada archivo.
+
+## Totales para el vídeo (rellenar al terminar los tres archivos)
+
+| Persona | Usos | Correctos o parciales | Incorrectos | Líneas aprox. | Tiempo ahorrado |
+| --- | --- | --- | --- | --- | --- |
+| Yesid | | | | | |
+| Edwin | | | | | |
+| Erick | | | | | |
+| **Total** | | | | | |
 
 - % de respuestas correctas o parcialmente correctas: ___
 - % de respuestas incorrectas: ___
