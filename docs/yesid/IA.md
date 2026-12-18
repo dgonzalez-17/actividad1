@@ -33,3 +33,13 @@ Mi parte: datos de prueba, detalle de libro, checkout, `ProtectedRoute`, hook `u
 
 ## #4 — Revisión del repositorio y guion del vídeo
 - **Resultado:** comparación de `main` con el enunciado, pruebas automáticas temporales de los flujos y guion de la vídeo-memoria. Sin líneas de código en el proyecto.
+
+## Lección aprendida: cómo escribiría ahora los prompts
+Mis prompts reales fueron abiertos y sin restricciones (ver arriba). Funcionaron porque la IA pudo leer el repositorio, pero lo habitual es dar contexto, objetivo y límites. Esta es la versión mejorada que usaría desde ahora; **no es el prompt que usé**, es lo que cambiaría:
+
+> Contexto: React 19 + Vite + react-router-dom, sin back-end; los datos viven en `src/utils/*.js`.
+> Objetivo: vista de detalle de libro en `/catalogo/:bookId`, único lugar donde se añade al carrito.
+> Restricciones: solo JS/JSX, sin librerías nuevas, `npm run lint` sin errores, sin tocar el login ni el perfil de otros compañeros.
+> Entrega: lista de archivos modificados y cómo probarlo.
+
+Con esto habría ahorrado la revisión inicial del estado del repo y evitado que la IA decidiera por su cuenta qué construir.
