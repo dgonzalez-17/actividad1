@@ -10,19 +10,23 @@ El enunciado pide usar IA para estilos CSS y datos de prueba. La lógica con IA 
 
 ## Totales para el vídeo
 
-| Persona | Usos | Correctos o parciales | Incorrectos | Líneas aprox. | Tiempo ahorrado |
-| --- | --- | --- | --- | --- | --- |
-| Yesid | 3 | 3 (2 parciales) | 0 | ~900 | ~6 h |
-| Edwin | 6 | 6 (2 parciales) | 0 | ~415 | ~3 h |
-| Erick | 4 | 4 | 0 | ~110 | ~1,5 h |
-| **Total** | **13** | **13 (4 parciales)** | **0** | **~1.425** | **~10,5 h** |
+Criterio: **correcta** = sirvió tal cual; **parcial** = hubo que corregir o ajustar algo para que funcionara; **incorrecta** = la solución no resolvió lo pedido.
 
-- % de respuestas correctas o parcialmente correctas: **100 %** (9 correctas y 4 parciales, corregidas en el momento)
+| Persona | Usos | Correctas | Parciales | Incorrectas | Líneas aprox. | Tiempo ahorrado |
+| --- | --- | --- | --- | --- | --- | --- |
+| Yesid | 3 | 1 | 2 | 0 | ~900 | ~6 h |
+| Edwin | 6 | 4 | 2 | 0 | ~415 | ~3 h |
+| Erick | 4 | 3 | 1 | 0 | ~110 | ~1,5 h |
+| **Total** | **13** | **8** | **5** | **0** | **~1.425** | **~10,5 h** |
+
+- % de respuestas correctas: **62 %** (8 de 13)
+- % de respuestas parciales, corregidas a mano: **38 %** (5 de 13)
 - % de respuestas incorrectas: **0 %**
+- Correctas o parcialmente correctas, en conjunto: 100 %
 - Líneas de código aproximadas generadas con IA: **~1.425**
 - Tiempo estimado ahorrado: **~10,5 horas**
 
-**Cómo se calcularon:** se suman los registros de cada persona. Los tiempos de Yesid y de Erick son estimaciones (Erick no los había rellenado; las líneas de Erick salen de su `AVANCE.md`). No incluye el catálogo de 500 libros y las portadas SVG: quien los generó debe añadir su registro, y con ello subirían las líneas y las horas.
+**Cómo se calcularon:** se suman los registros de cada persona. El uso de Erick sobre el carrito en localStorage se cuenta como parcial porque, al integrarlo, hubo que corregir la importación de `useEffect`, la posición de `carritoGuardado` y el `useState` (aunque el código de la IA era correcto). Los tiempos de Yesid y de Erick son estimaciones (Erick no los había rellenado; sus líneas salen de su `AVANCE.md`). No incluye el catálogo de 500 libros y las portadas SVG: quien los generó debe añadir su registro, y con ello subirían las líneas y las horas.
 
 ## Lecciones aprendidas
 
